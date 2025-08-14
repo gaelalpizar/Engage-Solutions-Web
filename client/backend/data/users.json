@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "firstName": "Juan",
+    "lastName": "Mora",
+    "dateOfBirth": "2000-01-01",
+    "email": "admin@admin.com",
+    "password": "$2b$10$i99bwTGBteJNhbqSJkHISu/nUR7n49NIR3shOxpZAnabtgggYn8P2",
+    "promoAccepted": false,
+    "registeredAt": "2025-05-25T02:15:18.655Z"
+  },
+  {
+    "id": 2,
+    "firstName": "Alejandro",
+    "lastName": "Barboza Taylor",
+    "dateOfBirth": "2002-10-26",
+    "email": "alebartay97@gmail.com",
+    "password": "$2b$10$gAkGIXjlF9UdZnN.pAZAkehjgkxBFhgbmDHQ3J.y9b5cDceZpDhTi",
+    "promoAccepted": true,
+    "registeredAt": "2025-05-28T01:52:45.793Z"
+  },
+  {
+    "id": 3,
+    "firstName": "Gael",
+    "lastName": "Alpizar",
+    "dateOfBirth": "2025-05-08",
+    "email": "gael.alpizar@ucr.ac.cr",
+    "password": "$2b$10$vSjnAoio780dyxRkhrSUxuiMlo4151QwQDJN36WpttPPYibumEfI6",
+    "promoAccepted": false,
+    "registeredAt": "2025-05-29T04:46:22.664Z"
+  }
+]

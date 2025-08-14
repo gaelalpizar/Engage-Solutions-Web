@@ -1,0 +1,140 @@
+.cartWrapper {
+    padding: 3rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .cartTitle {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 6rem;
+    text-align: left;
+  }
+  
+  .cartItemsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .cartItemCard {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    border: 1px solid #d1d5db;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cartItemImage {
+    width: 15rem;
+    height: 15rem;
+    object-fit: cover;
+    border-radius: 0.75rem;
+  }
+  
+  .cartItemDetails {
+    flex: 1;
+  }
+  
+  .cartItemName {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+  
+  .cartItemPrice {
+    font-size: 1.25rem;
+    color: #6b7280;
+  }
+  
+  .quantityContainer {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+  }
+  
+  .quantityBox {
+    width: 7rem;
+    height: 3.5rem;
+    border: 2px solid #82A8AC;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    background-color: #f0fdfa;
+  }
+  
+  .quantityButton {
+    padding: 0.5rem 1rem;
+    background-color: #82A8AC;
+    color: white;
+    border-radius: 0.5rem;
+    font-size: 1.25rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+  }
+  
+  .quantityButton:hover {
+    background-color: #5d7c80;
+  }
+  
+  .deliveryInfo {
+    margin-top: 1rem;
+  }
+  
+  .deliveryText {
+    font-size: 1rem;
+    color: #6b7280;
+  }
+  
+  .removeButton {
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .removeButton:hover {
+    text-decoration: underline;
+  }
+  
+  .subtotalContainer {
+    margin-top: 2rem;
+    text-align: center;
+  }
+  
+  .subtotalText {
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  
+  .checkoutButton {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: #f8da63;
+    color: black;
+    font-size: 1.75rem;
+    font-weight: bold;
+    border-radius: 0.75rem;
+    text-align: center;
+    transition: background-color 0.3s;
+  }
+  
+  .checkoutButton:hover {
+    background-color: #e8c851;
+  }
+  
+  .emptyCartMessage {
+    text-align: center;
+    font-size: 1.25rem;
+    color: #6b7280;
+  }
+  

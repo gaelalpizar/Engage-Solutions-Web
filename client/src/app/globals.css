@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+:root {
+    --background: #ffffff;
+    --foreground: #171717;
+    --color-primary-background: #ffffff;
+    --color-secondary-background: #eceaea;
+    --color-accent-green: #82a8ac;
+    --color-accent-pink: #fae4e4;
+    --color-body: #0000000;
+}
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-sans: var(--font-geist-sans);
+    --font-mono: var(--font-geist-mono);
+    --color-primary-background: #ffffff;
+    --color-secondary-background: #eceaea;
+    --color-accent-green: #82a8ac;
+    --color-accent-pink: #fae4e4;
+    --color-body: #0000000;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: #0a0a0a;
+        --foreground: #ededed;
+    }
+}
+
+body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Estilos del footer */
+.main-footer {
+    background-color: #333;
+    color: #eee;
+    padding: 30px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.footer-section {
+    flex: 1 1 200px;
+    min-width: 200px;
+    margin-bottom: 20px;
+}
+
+
+.footer-section h4 {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section li {
+    margin-bottom: 8px;
+}
+
+.footer-section a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: var(--color-accent-green);
+}
+
+.footer-bottom {
+    background-color: #222;
+    color: #aaa;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.8em;
+}
+
+.payment-methods img {
+    max-height: 30px;
+    margin-right: 5px;
+}
+
+/* Ajustes para hácer el footer responsive */
+@media (max-width: 768px) {
+    .main-footer {
+        flex-direction: column;
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+}
+
+/* Transición para el menú móvil */
+.mobile-menu-transition {
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.2s ease-out, transform 0.2s ease-out;
+}
+
+.mobile-menu-transition.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+

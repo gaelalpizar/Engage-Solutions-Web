@@ -1,0 +1,289 @@
+.checkoutContainer {
+    padding: 2rem;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.checkoutTitle {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.cartItemsList {
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.cartItemsList h2 {
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.cartItem {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cartItem:last-child {
+    border-bottom: none;
+}
+
+.itemImage {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    margin-right: 1rem;
+    border-radius: 4px;
+}
+
+.itemDetails {
+    flex-grow: 1;
+}
+
+.itemName {
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+}
+
+.quantityControl {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.quantityControl button {
+    padding: 0.25rem 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.quantityInput {
+    width: 40px;
+    padding: 0.25rem;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.itemPrice {
+    font-size: 1rem;
+    color: #333;
+}
+
+.totalPrice {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 2px solid #ddd;
+    text-align: right;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Estilos del formulario de dirección de entrega */
+.deliveryForm {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.deliveryForm h2 {
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.formGrid {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.formRow {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.formRow > .formGroup {
+    flex: 1;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+.formGroup label {
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+    color: #555;
+}
+
+.formGroup input[type="text"],
+.formGroup input[type="email"],
+.formGroup input[type="tel"] {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.formGroup .error {
+    font-size: 0.8rem;
+    color: #dc2626;
+    margin-top: 0.25rem;
+}
+
+/* Estilos de los métodos de pago */
+.paymentMethods {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.paymentMethods h2 {
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.paymentOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.paymentOptionLabel {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+    justify-content: space-between; /* Distribuir el texto y los logos */
+}
+
+.paymentOptionLabel input[type="radio"] {
+    margin-right: 0.75rem;
+}
+
+.paymentLogos {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.mastercardLogo {
+    width: 30px;
+    height: 20px;
+    background-image: url('/mastercard.png'); /* Reemplaza con la ruta real de tu logo */
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.visaLogo {
+    width: 30px;
+    height: 20px;
+    background-image: url('/visa.png'); /* Reemplaza con la ruta real de tu logo */
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.paypalLogo {
+    width: 50px;
+    height: 20px;
+    background-image: url('/paypal.png'); /* Reemplaza con la ruta real de tu logo */
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.sinpeLogo {
+    width: 50px;
+    height: 20px;
+    background-image: url('/sinpe.png'); /* Reemplaza con la ruta real de tu logo */
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.paymentDetails {
+    margin-top: 1rem;
+    padding: 1rem;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.paymentDetails h3 {
+    font-size: 1.2rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.paymentDetails .formRow {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.paymentDetails .formRow > .formGroup {
+    flex: 1;
+}
+
+.paymentDetails .formGroup {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+.paymentDetails .formGroup label {
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+    color: #555;
+}
+
+.paymentDetails .formGroup input[type="text"],
+.paymentDetails .formGroup input[type="file"] {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.paymentDetails .formGroup .error {
+    font-size: 0.8rem;
+    color: #dc2626;
+    margin-top: 0.25rem;
+}
+
+/* Botón de confirmar orden */
+.confirmOrderButton {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    margin-top: 2rem;
+    background-color: #ffc85e; /* Un amarillo similar al de la imagen */
+    color: #333;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.confirmOrderButton:hover {
+    background-color: #f7b538;
+}

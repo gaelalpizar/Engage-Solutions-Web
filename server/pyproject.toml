@@ -1,0 +1,28 @@
+[project]
+name = "engage-solutions-web-page"
+version = "0.1.0"
+description = "This is the microservice backend that will handle requests for the Colibri Artesano web page"
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.9,<3.14"
+dependencies = [
+    "uvicorn (>=0.34.3,<0.35.0)",
+    "fastapi (>=0.115.13,<0.116.0)",
+    "pymongo[srv] (>=4.13.2,<5.0.0)",
+    "pydantic[email] (>=2.11.7,<3.0.0)",
+    "python-dotenv (>=1.1.1,<2.0.0)",
+    "python-jose[cryptography] (>=3.5.0,<4.0.0)",
+    "python-multipart (>=0.0.20,<0.0.21)",
+    "passlib (>=1.7.4,<2.0.0)",
+    "bcrypt (>=4.3.0,<5.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
